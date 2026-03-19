@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Wed Jul 23 00:18:26 IST 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.14.2.0 - (1828579): instance a816c00e-0198-3377-3159-000003135d50 
+on database directory E:\SparkSQLTableDemo\metastore_db with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@5cb0d902 
+Loaded from file:/C:/Programs/Spark/spark-3.4.4/jars/derby-10.14.2.0.jar
+java.vendor=Oracle Corporation
+java.runtime.version=11.0.0.2+2-2
+user.dir=E:\SparkSQLTableDemo
+os.name=Windows 10
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
